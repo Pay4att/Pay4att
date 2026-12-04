@@ -27,7 +27,14 @@ Based in China, I work on local agents, multimodal services, full-stack products
 
 ### Toolbox
 
-`Python` · `TypeScript` · `JavaScript` · `React` · `PyTorch` · `FastAPI` · `LangGraph` · `Ollama` · `Docker`
+**Languages**  
+![Python](https://img.shields.io/badge/Python-24292F?style=flat-square&logo=python&logoColor=FFD343) ![TypeScript](https://img.shields.io/badge/TypeScript-24292F?style=flat-square&logo=typescript&logoColor=70B4FF) ![JavaScript](https://img.shields.io/badge/JavaScript-24292F?style=flat-square&logo=javascript&logoColor=F7DF1E)
+
+**AI & ML**  
+![PyTorch](https://img.shields.io/badge/PyTorch-24292F?style=flat-square&logo=pytorch&logoColor=FF7868) ![LangGraph](https://img.shields.io/badge/LangGraph-24292F?style=flat-square&logo=langgraph&logoColor=A8E9D5) ![Ollama](https://img.shields.io/badge/Ollama-24292F?style=flat-square&logo=ollama&logoColor=FFFFFF)
+
+**App & infrastructure**  
+![React](https://img.shields.io/badge/React-24292F?style=flat-square&logo=react&logoColor=61DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-24292F?style=flat-square&logo=fastapi&logoColor=63DDCA) ![Docker](https://img.shields.io/badge/Docker-24292F?style=flat-square&logo=docker&logoColor=7BBFFF)
 
 Most often around **AI agents**, **multimodal systems**, **industrial vision**, and **hardware integration**.
 
