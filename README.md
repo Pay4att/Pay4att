@@ -5,7 +5,7 @@ I build AI systems that connect **models, software, and hardware**.
 Based in China, I work on local agents, multimodal services, full-stack products, and device automation. I care about what happens after the demo: reliable deployment, recoverable state, clear interfaces, and tools people can actually use.
 
 <p align="center">
-  <img src="./assets/four-engineering-models.webp" alt="Four PLE Bench engineering illustrations assembling in sequence: structural, civil, electrical, and mechanical." width="100%" />
+  <img src="./assets/four-engineering-models-31fps.webp" alt="Four PLE Bench engineering illustrations assembling in sequence: structural, civil, electrical, and mechanical." width="100%" />
 </p>
 
 <p align="center"><sub>Recorded from my local reproduction of the <a href="https://ple-bench.com/#research">PLE Bench</a> engineering gallery.</sub></p>
@@ -17,6 +17,13 @@ Based in China, I work on local agents, multimodal services, full-stack products
 - **[Paper Multi-Agents Platform](https://github.com/Pay4att/Paper-MultiAgentsPlatform)** — a local Ollama research workspace for DOI and title search, PDF analysis, full-text Q&A, and report generation.
 - **[Switch Agent](https://github.com/Pay4att/Switch-agent)** — a local language-model agent that controls a Nintendo Switch through a remote controller API, with analog-stick input, NFC loading, and automatic reconnection.
 - **[Aster Music](https://github.com/Pay4att/Aster-Music)** — a full-stack React music app for discovery, playlists, and playback, with authentication and themes.
+
+### Selected private work
+
+- **Radar & RadarConfigurator** · *Private* — a point-cloud measurement service and a desktop tool for inspecting 3D data, configuring detection regions, and rolling back configuration changes.
+- **ProbeWave Studio** · *Private* — a Qt desktop workbench for instrument control, automated raster scanning, and visualizing scan data.
+- **Insight BI Workbench** · *Private* — a browser-local Excel and CSV analysis tool with interactive dashboards and standalone HTML export.
+- **VS Code WeChat Book** · *Private* — a status-bar reader for WeChat Reading and local EPUBs, with sentence navigation and cross-device progress sync.
 
 ### Toolbox
 
